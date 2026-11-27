@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "49x Driver",
+    "slug": "busapp-49x-driver",
+    "version": "1.0.0",
+    "orientation": "default",
+    "newArchEnabled": true,
+    "scheme": "driver49x",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0D0F13",
+    "splash": {
+      "backgroundColor": "#0D0F13",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fortynine.driver"
+    },
+    "android": {
+      "package": "com.fortynine.driver",
+      "adaptiveIcon": { "backgroundColor": "#0D0F13" }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "backgroundColor": "#2A2F38"
+    },
+    "plugins": ["expo-router", "expo-font", "expo-notifications"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
